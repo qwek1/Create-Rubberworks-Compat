@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "H": {
+      "item": "create:shaft"
+    },
+    "I": {
+      "item": "create:industrial_iron_block"
+    },
+    "K": {
+      "item": "rubberworks:rubber_sheet"
+    },
+    "W": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    " W ",
+    "KIK",
+    "KHK"
+  ],
+  "result": {
+    "count": 1,
+    "id": "simulatedcoasters:coaster_cart"
+  }
+}
