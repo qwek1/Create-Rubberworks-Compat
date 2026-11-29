@@ -9,6 +9,8 @@ To use, add the datapack into your world's datapacks folder or with a datapack l
 
 Supported Mods:
 - Create Aeronautics
+- Create Aeronautics: Transmission & Linkage
+- Create: Coasters Simulated
 - Create: Diesal Generators
 - Create Encased
 - Create: Electro Energetics
@@ -16,3 +18,5 @@ Supported Mods:
 - Create: Hypertubes
 - Create: Power Grid
 - Create : Misc & Things
+- Create: Loconautics
+- Drive-By-Wire With Sable
